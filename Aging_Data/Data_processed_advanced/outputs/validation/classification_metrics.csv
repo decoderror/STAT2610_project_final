@@ -1,0 +1,3 @@
+Model,Macro_F1,Strategy,n_docs
+NaiveBayes_TFIDF,NA,LOO,6
+LinearSVM_TFIDF,NA,LOO,6

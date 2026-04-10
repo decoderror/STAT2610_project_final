@@ -1,0 +1,6 @@
+Figure_File,Output_Folder,Purpose_in_Methodology
+K_diagnostics.png,D:/Desktop/R_processing/Aging_Data/Data_processed_advanced/outputs/figures,Methodology: K selection diagnostics (coherence and exclusivity trade-off)
+topic_prevalence_by_country_heatmap.png,D:/Desktop/R_processing/Aging_Data/Data_processed_advanced/outputs/figures,Methodology: Cross-region structural comparison via topic prevalence heatmap
+topic_trends_by_year.png,D:/Desktop/R_processing/Aging_Data/Data_processed_advanced/outputs/figures,Results: Temporal evolution of topic prevalence over publication years
+doc_map_umap_tfidf.png,D:/Desktop/R_processing/Aging_Data/Data_processed_advanced/outputs/figures,Results: 2D narrative similarity map via UMAP on TF-IDF features
+wordcloud_divergence_topics.png,D:/Desktop/R_processing/Aging_Data/Data_processed_advanced/outputs/figures,Results/Discussion: Divergent region-specific aging discourse word cloud

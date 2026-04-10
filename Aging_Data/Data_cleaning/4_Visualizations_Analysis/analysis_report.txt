@@ -1,0 +1,16 @@
+TEXT ANALYSIS REPORT
+====================
+Generated: 2026-04-10
+Total documents analyzed: 20
+Total tokens: 93,974
+Unique words: 5,109
+Average words per document: 4698.7
+Vocabulary richness: 0.0544
+
+OUTPUT FILES CREATED:
+- Comparative analysis charts (country comparison, vocabulary distribution)
+- Statistical summaries for methods section
+- Publication-ready figures (300-600 DPI)
+- Reproducibility datasets
+
+READY FOR PAPER SUBMISSION!

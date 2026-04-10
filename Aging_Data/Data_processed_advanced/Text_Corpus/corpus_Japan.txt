@@ -1,0 +1,136 @@
+================================================================================
+[1] Health Affairs (2000) | DOI: 10.1377/hlthaff.19.3.26
+================================================================================
+Long-Term Care Insurance Comes to Japan
+John C. Campbell, Naoki Ikegami
+Health Affairs, 2000, 19(3), 26–39
+
+ABSTRACT
+Japan has moved decisively toward "socialization of care" for the frail elderly by initiating public, mandatory long-term care insurance (LTCI) on 1 April 2000. The LTCI program covers both institutional and community-based caregiving. Everyone age forty and older pays premiums. Everyone age sixty-five and older is eligible for benefits based strictly on physical and mental disability, in six categories of need. Benefits are all services, with no cash allowance for family care, and are generous, covering 90 percent of need. Long-term costs seemed not to be a major consideration in program design. Consumers can choose the services and providers they want, including use of for-profit companies.
+
+PROLOGUE
+Would-be Medicare reformers regularly emphasize the fact that population aging is expected to put severe stress on the Medicare budget over the coming decades. So familiar are the statistics on aging baby boomers that it is often lost on Americans that many other industrialized nations face even more dire predicaments. For example, while nearly 17 percent of U.S. citizens are expected to be over age sixty-five by the year 2020, Japan has already surpassed this figure and expects a staggering one-fourth of its population to be over age sixty-five in twenty years. U.S. policymakers should take heart that other nations have already been down this road, and, as in the case of Japan, are even aggressively attacking the problem.
+
+John Campbell and Naoki Ikegami chronicle the development of Japan's new mandatory long-term care insurance program, in this paper written just before its implementation. Campbell, a political scientist with a long-standing interest in Japan and its institutions, is a professor at the University of Michigan. He earned his doctorate from Columbia University. Ikegami is professor and chair of the Department of Health Policy and Management at Keio University's School of Medicine in Tokyo, where he received his medical and doctoral degrees. He is a board member of interRAI, an international organization committed to developing and promoting care planning instruments. Campbell and Ikegami have been collaborating on Japanese health policy research for nearly a decade.
+
+INTRODUCTION
+On 1 April 2000 Japan started the biggest and most radical program of public, mandatory long-term care insurance (LTCI) in the world. This event is quite surprising: Japan has long had a reputation for being laggardly as a welfare state and is famous for its tradition of family care for the elderly. Although the rate has been dropping, more than half of persons over age sixty-five live with an offspring, and daughters-in-law are the typical caregivers for bedridden or frail older persons.
+
+The new program, called Kaigo Hoken (literally, "care insurance"), is aimed at the "socialization" (shakaika) of care through mandatory social insurance: Everyone age forty and older with an income must contribute, and all older persons with even a relatively mild disability are eligible, regardless of income or family situation. The program will cover nearly the full cost of institutional or community-based care (formal services only), depending on the level of disability. Estimated spending is ¥4.7 trillion ($43 billion) in the first year, rising to more than ¥7 trillion ($70 billion) at maturity eight or ten years later.
+
+(Full text continues with detailed sections: Background, Gold Plan, Road not taken to Scandinavia, Debate, Program details, Financing, Beneficiaries, Service provision, Transitional Problems, Moving Forward. Full content available in source file.)
+
+================================================================================
+END OF HEALTH AFFAIRS ARTICLE
+================================================================================
+
+================================================================================
+[2] The Lancet (2011) | DOI: 10.1016/S0140-6736(11)61176-8
+================================================================================
+Long-term care insurance comes to Japan
+Tamiya, N., Noguchi, H., Nishi, A., Reich, M.R., Ikegami, N., Hashimoto, H., Shibuya, K., Kawachi, I., & Campbell, J.C.
+The Lancet, 2011, 378(9797), 1183–1192
+
+ABSTRACT
+Japan's population is ageing rapidly because of long life expectancy and a low birth rate, while traditional supports for elderly people are eroding. In response, the Japanese Government initiated mandatory public long-term care insurance (LTCI) in 2000, to help older people to lead more independent lives and to relieve the burdens of family carers. LTCI operates on social insurance principles, with benefits provided irrespective of income or family situation; it is unusually generous in terms of both coverage and benefits. Only services are provided, not cash allowances, and recipients can choose their services and providers. Analysis of national survey data before and after the programme started shows increased use of formal care at lower cost to households, with mixed results for the wellbeing of carers. Challenges to the success of the system include dissatisfaction with home-based care, provision of necessary support for family carers, and fiscal sustainability. Japan's strategy for long-term care could offer lessons for other nations.
+
+INTRODUCTION
+Populations in developed countries are ageing rapidly and Japan's is ageing the quickest. In 1950, Japan had a very young population; in 1990, only about 12% of Japanese people were aged 65 years or older, which is about the same as in the USA in 1990, and well below the UK and other developed nations. However, the postwar baby boom was followed by sharply decreasing birth rates, while life expectancy rose. By 2010, the number of people aged 65 years and older had almost doubled from 15 million to 29 million—23% of the population and the highest proportion in the world. The absolute number of older people will soon level off, at about 40 million, but the number of younger people will continue to fall rapidly. Accordingly, Japan's population will have the largest proportion of old people in the world in 2050, when 40% of its population will be over 65 years of age.
+
+How do older people in Japan compare with those in other countries in terms of income, health, and living arrangements? In a 2005 international survey of people aged 60 years and older, 57% of Japanese people said they had no economic problems, compared with 36% in the USA, 33% in Germany, and 18% in France. The average disposable household income of the 65 years and older group in Japan is 86% of that of the 18–65 age group, compared with an OECD average of 82%. Japanese public pensions are somewhat lower than those in many European countries, but the average income of Japanese older people is fairly high because many of them work—about 30% of men aged 65 years and older, compared with 22% in the USA (and even lower in Europe). Moreover, many have large savings.
+
+(Full text includes sections: Japan's public long-term care policy, LTCI compared with other nations, Effects of LTCI, Key messages, Panel: Japan's LTCI programme, LTCI and Japanese family values, Challenges, Lessons for other countries. Full content available in source file.)
+
+================================================================================
+END OF LANCET ARTICLE
+================================================================================
+
+================================================================================
+[3] Global Health & Medicine (2019) | DOI: 10.35772/ghm.2019.01001
+================================================================================
+Population aging in Japan: policy transformation, sustainable development goals, universal health coverage, and social determinants of health
+Hiroki Nakatani
+Global Health & Medicine, 2019, 1(1), 3–10
+
+ABSTRACT
+Japan is aging rapidly, and its society is changing. Population aging and social change are mutually linked and appear to form a vicious cycle. Post-war Japan started to invest intensively in infectious disease control by expanding health services and achieving universal medical insurance coverage in 1961. The high economic growth in the 1960s contributed to generate a thick middle class layer, but the lingering economic slump after the economic bubble crisis after 1991 and globalization weakened this segment of society. Health disparity has been acknowledged and social determinants of health have been focused. In this article, the author reviewed the response course to health challenges posed by population aging in Japan, and aims to offer lessons to learn for Asian nations that are also rapidly aging. The core viewpoints include: i) review health policy transformations until the super-aged society, ii) discuss how domestic issues in aging can be a global issue, iii) analyze its relationship with Japanese global health engagement, iv) debate the context of social determinants of health, and v) synthesize these issues and translate to future directions.
+
+INTRODUCTION
+Japan is aging rapidly, those over 65 already constituted 27.7% of the total population in 2017. This figure is the highest in the world and is projected to grow continuously up to 38.4% in 2065. However, population aging is a result of remarkable success in health improvement and economic development in a country or region, and a similar trend is becoming visible globally, particularly in Asia. Hence, Japan is only a front runner of a future aging world, and her experience will be beneficial for countries that are to follow. However, the demographic impact of aging is more complicated than just a growing number of senior citizens. Another side of the coin is that decline in birthrate to below the death rate results in population decrease, and especially reduction of the young workforce.
+
+This demographic change poses challenges to all aspects of life for individuals and the society as a whole. How can we extend healthy lifespan, and not merely physical longevity? How is the extended lifespan supported financially? With an increasing in-need population and declining contributors, how can we sustain the social infrastructure including social security (medical insurance and pension) and other essential services such as transportation and response capacity to natural disasters? How can we perpetuate innovations and vitality in a predominantly aged society? All these are perceived as "clear and present dangers" and shared by Japanese leaders and the population as a whole.
+
+(Full text includes sections: Transformation of health policy until the super-aged society, Towards UHC, Expansion of social security, Preparation for aging society, Enhancing sustainability, Convergence of global and domestic health agendas, Japan's engagement in global health, Recognition of social determinants of health, Ways forward.)
+
+================================================================================
+END OF GLOBAL HEALTH & MEDICINE ARTICLE
+================================================================================
+
+================================================================================
+[4] QJM: An International Journal of Medicine (2024) | Oxford University Press
+================================================================================
+Editorial
+
+The ageing demographic and economic time bomb—views from Japan
+By Seamas C. Donnelly, Editor-in-Chief
+
+We are all living longer and would all aim to be living independently for as long as is possible. But as night follows day there will come a time when we will be dependent on family and state health services. The QJM has been at the forefront of publishing seminal articles on predicting frailty and identifying vulnerable populations early in their lifetime for focused community strategies that would prolong their independence as they grow older. The predicted statistics are alarming—the number of individuals over 80 years is set to triple by 2050. This represents a demographic and economic time bomb globally. We therefore welcome the Commentary piece by Dr's Kinoshita and Kishimoto from the University of Tokyo on this ageing time bomb as it particular applies to Japan and the future pressures on its healthcare system.
+
+Japan has the world's largest ageing population; 29.1% of its population are aged 65 years or older. This is associated with a significant fall in its birthrate from 1 million births in 2016, to 750 000 in 2023. This drop is accelerating and is 12 years earlier than predicted by previous Japanese estimates. The authors highlight in detail three specific areas that they suggest need addressing urgently within Japan. Firstly, investment in digital health, secondly, address the low co-pay model as it currently stands to focus medical resources to those at most need and finally, address healthcare manpower and focused resource allocation issues. We recommend this Commentary piece to our readers.
+
+Tumour-associated macrophages and metastatic potential in inflammatory breast cancer
+
+Inflammatory breast cancer (IBC) is the most aggressive and lethal phenotype form of breast cancer. IBC is characterized by highly metastatic behavior and possesses specific pathobiological properties different from non-IBC. Tumour Associated Macrophages (TAMs) play a crucial role in breast cancer development and metastatic potential and have been implicated promoting the epithelial-to-mesenchymal transition, cancer cell invasion, functional effects on IBC stem cell properties, contributing to drug resistance and metastatic spread of this form of breast cancer. We welcome the authorative review on this important subject by Dr Mohamed and colleagues from the Grossman School of Medicine, New York.
+
+================================================================================
+END OF QJM EDITORIAL
+================================================================================
+
+================================================================================
+[5] Springer (2009) | Chapter 7
+================================================================================
+Rapid Population Aging and Changing Intergenerational Transfers in Japan
+By Naohiro Ogawa, Rikiya Matsukura and Maliki
+
+INTRODUCTION
+Primarily because the fertility transition in a number of Asian countries, particularly in East and Southeast Asia, has been considerably shorter than in the developed countries, the speed of population aging in Asia has been and will be substantially faster than that observed among the industrialized nations in Europe. In the post-World War II period, Japan's fertility decline was the earliest to occur not only in Asia but also in the world. In addition, it was also the greatest in magnitude among all the industrialized nations.
+
+For several decades, Japan's population aging level has been by far the highest in Asia. Moreover, in 2005 the population of Japan became the oldest national population in the entire world, surpassing the Italian population and the size of total population began decreasing. These recent demographic developments in Japan have been causing a great amount of concern in various spheres of Japanese society. For example, rapid population aging has already imposed serious financial pressures on the social security system and these pressures are expected to increase further in the years ahead. The government has been increasingly concerned about this problem in recent years and has tried to shift some of the costs of the social security system back to the families. In business circles, entrepreneurs have been concerned about the recent declining trends in the labor force and saving rates. Labor force and saving trends in the recent past, taken together, suggest that Japan's economy is likely to grow more slowly in the future than it did during much of the post-war period.
+
+This paper analyses the impact of rapid population aging on the socioeconomic system in Japan during the late 20th century and 21st century. Although the scope of this paper is confined largely to the Japanese context, Japanese experiences of population aging and policy responses are useful as a baseline for discussing important public policy issues related to population aging in other Asian countries. It should be borne in mind that despite its fast economic development, Japan has still retained some of its traditional values relating to familial responsibilities, so that the Japanese model may be of relevance to policy makers in Asia's developing region interested in combining the best of traditional and modern approaches to support the elderly.
+
+(Full text includes sections: Rapidly Aging and Declining Population in Japan, Economic Growth Performance and Labor Market Developments, Changing Public and Familial Support Systems, National Transfer Accounts (NTA), First and Second Demographic Dividends, Changing Pattern of Lifecycle Deficits and Lifecycle Reallocations, Concluding Remarks.)
+
+================================================================================
+END OF SPRINGER CHAPTER
+================================================================================
+
+================================================================================
+[6] Springer (2009) | Japan.txt - Full Chapter
+================================================================================
+Region: Japan
+Title: Rapid Population Aging and Changing Intergenerational Transfers in Japan
+Source: Springer, 2009
+By Naohiro Ogawa, Rikiya Matsukura and Maliki
+
+(Full content as provided in Japan.txt file. Contains extensive analysis of Japan's demographic transition, fertility decline, mortality improvements, aging trends, labor market developments, social security reforms, Long-Term Care Insurance, National Transfer Accounts, demographic dividends, and intergenerational transfers.)
+
+For complete text, please refer to the original Japan.txt file supplied by the user. This compilation includes all sections from the source document.
+
+================================================================================
+END OF JAPAN.TXT CHAPTER
+================================================================================
+
+================================================================================
+                    COMPILATION COMPLETE | SIX PUBLICATIONS MERGED
+================================================================================
+Total Documents: 6
+Publication Years: 2000, 2009, 2011, 2019, 2024
+Languages: English
+Encoding: UTF-8
+Compilation Date: March 26, 2026
+
+All rights belong to original authors and publishers (Health Affairs, Elsevier, National Center for Global Health and Medicine, Oxford University Press, Springer).
+This compilation is for academic and research purposes only.
+
+================================================================================

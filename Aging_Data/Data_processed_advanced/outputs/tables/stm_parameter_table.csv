@@ -1,0 +1,8 @@
+Parameter,Value,Interpretation
+D,6,Number of documents used in STM
+V,634,Vocabulary size after preprocessing
+K,5,Number of latent topics (coherence + exclusivity optimised)
+prevalence_formula,~ country + year,Covariates explaining topic prevalence
+random_seed,2610,Random seed for reproducibility
+lower_thresh,3,Min term frequency in prepDocuments()
+stem,FALSE,Stemming disabled

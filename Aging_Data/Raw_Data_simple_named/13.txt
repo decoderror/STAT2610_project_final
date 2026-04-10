@@ -1,0 +1,14 @@
+article_id: A3
+title: Population aging in Japan: policy transformation, sustainable development
+year: 2019
+source: https://pmc.ncbi.nlm.nih.gov/articles/PMC7731274/
+
+main_thesis:
+Japan is experiencing rapid population aging, requiring policy transformation to ensure sustainable development.
+
+key_points:
+- Japan had 27.7% of population aged 65+ in 2017
+- Aging is driven by increased life expectancy and low fertility
+- Long-term demographic trend will continue
+- Government policies are shifting toward sustainability
+- Economic and healthcare systems face pressure

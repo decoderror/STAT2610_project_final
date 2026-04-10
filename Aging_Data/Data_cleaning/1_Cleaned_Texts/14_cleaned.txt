@@ -1,0 +1,12 @@
+articleid: a4
+title: the ageing demographic and economic time bombviews from japan
+year: 2024
+source: https:academic.oup.comqjmedarticle117128277978874
+mainthesis:
+japans demographic aging and declining birth rate create major economic and social challenges.
+keypoints:
+around 29.1 of population aged 65
+birth rate declining significantly
+shrinking workforce impacts economy
+rising dependency ratio
+pressure on healthcare and pension systems

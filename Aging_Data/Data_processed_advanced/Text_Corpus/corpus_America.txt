@@ -1,0 +1,111 @@
+================================================================================
+MERGED DOCUMENT: RAND HRS FAMILY DATA + HOME HEALTH CARE + AGING IN CANADA/US
+================================================================================
+
+═══════════════════════════════════════════════════════════════
+PART I: RAND HRS FAMILY DATA 2022 (V1) DOCUMENTATION
+═══════════════════════════════════════════════════════════════
+
+RAND HRS Family Data
+File 2022 (V1)
+Documentation
+Includes 1992-2022 (Early Release)
+DELIA BUGLIARI, JOANNA CARROLL, MICHAEL D. HURD,
+STEPHEN LEE, REGAN MAIN, SUSANN ROHWEDDER
+Sponsored by the National Institute on Aging and the Social Security Administration
+December 2025
+
+About RAND
+The RAND Corporation is a research organization that develops solutions to public policy challenges to help make communities throughout the world safer and more secure, healthier and more prosperous. RAND is nonprofit, nonpartisan, and committed to the public interest.
+
+Research Integrity
+Our mission to help improve policy and decision making through research and analysis is enabled through our core values of quality and objectivity and our unwavering commitment to the highest level of integrity and ethical behavior. To help ensure our research and analysis are rigorous, objective, and nonpartisan, we subject our research publications to a robust and exacting quality-assurance process; avoid both the appearance and reality of financial and other conflicts of interest through staff training, project screening, and a policy of mandatory disclosure; and pursue transparency in our research engagements through our commitment to the open publication of our research findings and recommendations, disclosure of the source of funding of published research, and policies to ensure intellectual independence.
+
+RAND’s publications do not necessarily reflect the opinions of its research clients and sponsors.
+Published by the RAND Corporation, Santa Monica, Calif.
+© 2025 RAND Corporation
+
+The Health and Retirement Study (HRS) is a longitudinal household survey conducted by the Institute for Social Research at the University of Michigan with funding from the National Institute on Aging (grant number NIA U01AG009740) and the Social Security Administration. The HRS is extraordinarily rich and complex, and its multidisciplinary data provide researchers the opportunity to investigate many different aspects related to population aging in the United States. With the goal of making the data more accessible to researchers, the RAND Center for the Study of Aging, with funding and support from the National Institute on Aging (NIA) and the Social Security Administration (SSA), has created the RAND HRS data products. This document describes the RAND HRS Family Data.
+
+Citation Instructions:
+1. Please cite both the HRS Data and the RAND HRS Family Data 2022 (V1) as follows:
+Health and Retirement Study, (RAND HRS Family Data 2022 (V1)) public use data. Produced and distributed by the University of Michigan with funding from the National Institute on Aging (grant number NIA U01AG009740). Ann Arbor, MI, (December 2025).
+RAND HRS Family Data 2022 (V1). Produced by the RAND Center for the Study of Aging, with funding from the National Institute on Aging (grant numbers NIA U1AG009740 and R01AG073289) and the Social Security Administration. Santa Monica, CA (December 2025).
+
+2. In addition, please include the following in the text of your paper:
+The HRS (Health and Retirement Study) is sponsored by the National Institute on Aging (grant number NIA U01AG009740) and is conducted by the University of Michigan.
+
+Preface
+The Health and Retirement Study (HRS) is a longitudinal household survey conducted by the Institute for Social Research at the University of Michigan with funding from the National Institute on Aging (grant number NIA U01AG009740) and the Social Security Administration. The HRS is extraordinarily rich and complex, and its multidisciplinary data provide researchers the opportunity to investigate many different aspects related to population aging in the United States. With the goal of making the data more accessible to researchers, the RAND Center for the Study of Aging, with funding and support from the National Institute on Aging (NIA, multiple grants) and the Social Security Administration (SSA), has created the RAND HRS data products. This document describes the RAND HRS Family data files.
+
+[Selected Highlights from Documentation]
+The RAND HRS Family Data 2022 (V1) incorporates the Early Release for 2022. It also makes clarifying adjustments and corrections to the data and documentation. Important Notice on Weights: Weights are available for Wave 16 (2022) for all cohorts except for the new cohort, Early Generation X (EGENX). Users should take this caveat into account when using the Wave 16 weights.
+
+New Variables: Parent Financial Transfers, Spouse Variables (e.g., SwHLTINSKN, SwWILLKN, SwLFINSKN), adjustments to missing values, improved tracking of former spouses, revisions to kid income brackets, life insurance variables, and more.
+
+The data contain Respondents from the HRS, AHEAD, CODA, WB, EBB, MBB, LBB, and EGENX entry cohorts. The Respondent-kid file contains one record per Respondent-kid pair. The Respondent file contains one record per person who responded to at least one HRS survey from 1992 to 2022.
+
+[Codebook structure, missing value codes, linkage quality, household and person weights, etc.]
+
+═══════════════════════════════════════════════════════════════
+PART II: HOME HEALTH CARE AND AGING IN PLACE (Economic Brief, Jan 2026)
+═══════════════════════════════════════════════════════════════
+
+Home Health Care and Aging in Place
+By John Bailey Jones, Yue Li and Urvi Neelakantan
+Economic Brief, January 2026, No. 26-02
+
+Key Takeaways:
+- Over time, older households have become more likely to age in place and more likely to receive long-term care at home.
+- One possible reason these trends might be related is that increased access to home health care has facilitated aging in place. Factors making home health care more accessible include an increased proportion of married seniors — which provides more opportunities for informal spousal caregiving — and increased public funding for formal home health care through Medicare and Medicaid.
+- An alternative hypothesis is that other forces have encouraged aging in place, which has in turn increased the demand for home health care. Potential factors include high home price growth and aging alongside one's neighbors.
+
+The continued aging of the U.S. population has coincided with numerous technological and institutional developments. This raises the possibility that, as retirement becomes more prevalent, the very nature of retirement will change as well. One such change may already be showing up in housing markets. As we've previously documented, older households are increasingly likely to age in place. Here, we examine how this trend relates to another: the shift from nursing home care to home health care (HHC).
+
+We consider two hypotheses for why aging in place and HHC move together. The first is that greater access to in-home care reduces the need for institutional care, making it easier for seniors to remain at home. Factors that increase the availability of in-home care include an increase in the number of older individuals who remain married — and thus potentially able to care for their spouses — and increased reimbursement by Medicare and Medicaid.
+
+The second hypothesis is that a stronger preference for aging in place has raised the demand for in-home care and greater public funding to support it. Housing markets may play a role: High returns on owner-occupied housing make aging in place more attractive, especially when downsizing involves taking out a new mortgage at higher rates. Another factor is neighborhood aging. Seniors may be more willing to stay put if their neighbors are also long-term residents and their communities offer amenities and services aimed at older households.
+
+Trends in Senior Housing
+Figures from decennial U.S. Census and American Community Survey show housing trends for those aged 65-79 and aged 80 and older. Single-family house ownership rates have increased since 1980: by 11 percentage points among those aged 65-79 and by 16pp among those 80 and older. The fraction of older households with at least two spare bedrooms has risen by 16pp since 1970.
+
+Trends in Long-Term Care
+The fraction of households aged 65 and older residing in institutional settings fell from 5.5 percent in 1970 to 3 percent in 2020. Conditional on health, HHC use has been increasing relative to nursing home care. Using the Health and Retirement Study (HRS), regressions show the likelihood of nursing home residence declines with each successive birth year, indicating older adults have become less likely to live in nursing homes over time. Being married reduces the likelihood of living in a nursing home, as does being a homeowner.
+
+For formal HHC, the likelihood of receiving HHC has increased over time. Individuals with ADL difficulties are more likely to receive HHC. Married individuals are less likely to receive formal HHC, largely because they substitute informal spousal care.
+
+Narratives
+One potential reason that aging in place and HHC move together is that greater access to HHC makes aging in place more desirable. Factors encouraging HHC use include an increase in the number of married older households and greater financial support from Medicare and Medicaid (especially following the 1999 Olmstead decision). Over the same period, CMS support for institutional care rose modestly, while HHC share of total long-term care expenditures increased at a constant rate since 1970.
+
+Discussion
+Aging in place and HHC can reinforce one another. Developments that make aging in place more desirable increase the demand for HHC, often bringing with it greater public support. At the same time, increased access to HHC makes it easier for households to age in place. As more neighbors choose to stay put, they can generate externalities that make aging in place even more desirable.
+
+═══════════════════════════════════════════════════════════════
+PART III: POPULATION AGING IN CANADA AND THE UNITED STATES (Springer, 2009)
+═══════════════════════════════════════════════════════════════
+
+Population Aging in Canada and the United States
+Source: Springer, 2009
+By Tracey A. LaPierre and Mary Elizabeth Hughes
+
+Introduction
+Population aging is a global phenomenon. The populations of developed nations have aged quickly over the last fifty years, shifting from a median age of 29.0 in 1950 to 38.6 in 2005. The U.S. and Canada form an interesting pair: both are relatively young, share a long undefended border, history of European settlement, cross-border migration, democratic governments, integrated consumer markets, large post-WWII baby booms, and recent immigration from Asia and Latin America. However, they differ in population size, minority composition, and health insurance systems (Canada provides National Health Insurance, the U.S. uses a market-based approach).
+
+A Long View of Population Aging
+In the last ten to twenty years, population aging has become a key issue in both nations, spurred by declines in fertility and the aging of baby boom cohorts. However, population aging is not a new phenomenon; both populations have been growing older since their founding. The aging reflects the demographic transition: shifts from high fertility and mortality to low rates. U.S. fertility decline began in the early nineteenth century, predating mortality decline. U.S. total fertility rate now hovers just below replacement (~2 children per woman). Mortality decline in the U.S. began around 1900; life expectancy at birth increased steadily, reaching 74 for men and 78 for women in 2001. Immigration has been an important source of population change; the mean age of the U.S. population increased steadily from 1820 onward.
+
+Canada also traces its origins to 17th century European colonization, with strong French presence. Fertility was high in colonial Canada, and after confederation (1867) the population remained relatively young. Canadian fertility began to decline after confederation; the total fertility rate is now around 1.5 children per woman. Mortality improved through the 20th century, and life expectancy in 1999 was among the highest in the OECD. Immigration has been a key component of Canadian growth, and after 1970 the immigration stream shifted towards non-European origins.
+
+The Elderly Populations of Canada and the United States
+Older populations are heterogeneous, with variation by age group, gender, race/ethnicity, nativity, health, economic status, family structure, and geography. Future cohorts of elderly will be better educated but also more economically unequal. Family structure has diversified with the second demographic transition (delayed marriage, cohabitation, divorce). Health status: chronic conditions increase with age, but there is large variability. Alzheimer's disease and dementia will become more prevalent.
+
+Population Aging, Intergenerational Equity and Social Policy
+Income security: both countries have public pension systems (Social Security in the U.S., CPP/QPP and OAS in Canada) plus private pensions and personal savings. The U.S. Social Security trust funds are projected to be depleted by 2041 without reforms. Canada reformed CPP with steady-state financing and an investment board, ensuring long-term sustainability. Labor force participation: policies that discourage work at older ages (earnings tests, mandatory retirement) may be reformed to boost labor supply. Health care: Canada’s universal system vs. U.S. Medicare/Medicaid. Aging will increase health expenditures but not as dramatically as often claimed; technological change and prices are larger drivers. Long-term care: both countries rely heavily on informal care, but Canada has more public funding for formal LTC, while the U.S. relies on out-of-pocket spending and Medicaid after asset spend-down.
+
+Why is Population Aging Perceived as a Crisis?
+Media and political rhetoric often frame aging as a crisis, focusing on old-age dependency ratios. However, total dependency ratios will be similar to those during the baby boom era, and resources can be reallocated from younger to older groups. Moreover, positive aspects include volunteering, intergenerational support, market opportunities, and potential crime reduction. Adjusting the definition of “old age” upward would more accurately reflect gains in active life expectancy.
+
+Conclusion
+Population aging is not a transient crisis but a long-term outcome of the demographic transition. Both Canada and the U.S. have the capacity to manage the challenges without drastic reductions in living standards. It should be viewed as an opportunity for innovation, policy adjustment, and recognition of the contributions of older adults.
+
+--- End of merged document. Sources: RAND Corporation, Federal Reserve Bank of Richmond, Springer (LaPierre & Hughes). ---

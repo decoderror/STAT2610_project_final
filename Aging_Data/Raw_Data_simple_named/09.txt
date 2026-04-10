@@ -1,0 +1,79 @@
+IEA International Epidemiological Association
+
+Abstract
+
+Background: Subnational regional mortality inequalities are large and appear to be mostly increasing within industrialized countries, although comparative studies across high-income countries are scarce. Germany is an important country to examine because it continues to experience considerable economic disparities between its federal states, in part resulting from its former division.
+
+Methods: We analyze state-level mortality in Germany utilizing data from a newly constructed regional database based on the methodology of the Human Mortality Database. We compare time trends (1991?2015) in the German state-level standard deviation in life expectancy to that of other large, wealthy countries and examine the association between mortality and economic inequalities at the regional level. Finally, using contour-decomposition methods, we investigate the degree to which age patterns of mortality are converging across German federal states.
+
+Results: Regional inequalities in life expectancy in Germany are comparatively low internationally, particularly among women, despite high state-level inequalities in economic conditions. These low regional mortality inequalities emerged 5?10 years after reunification. Mortality is converging over most ages between the longest- and shortest-living German state populations and across the former East?West political border, with the exception of an emerging East?West divergence in mortality among working-aged men.
+
+Conclusions: The German example shows that large regional economic inequalities are not necessarily paralleled with large regional mortality disparities. Future research should investigate the factors that fostered the emergence of this unusual pattern in Germany.
+
+Key Messages
+
+? Among large Organisation for Economic Cooperation and Development (OECD) countries, Germany went from having the highest observed regional inequalities in mortality at the time of reunification to now having the lowest regional inequalities in mortality for women and moderate inequalities for men.
+
+? The low German regional inequalities in life expectancy coexist with large and persisting regional inequalities in economic conditions.
+
+? Although convergence is observed for overall mortality, an emerging East?West divergence in mortality at younger adult ages among men could presage future divergence in life expectancy.
+
+Introduction
+
+Here, we present analyses of state-level mortality from a newly constructed and harmonized regional database. In what follows, we assessed trends in subnational regional-level inequalities in mortality beginning from the decade prior to reunification. We compared the magnitude of subnational regional-level inequalities in mortality to those existing in other large wealthy countries, explored the relationship between economic conditions and subnational regional-level mortality in these countries, and examined the degree to which age patterns of mortality, in addition to life expectancy, are converging across German state borders.
+
+Data and methods
+
+The German Regional Human Mortality Database (HMD), 1982?2015
+
+Our time series covers an unusually long intercensal period between the 1981 census of East Germany, the 1987 census of West Germany and the first census after reunification in 2011. The 2011 census revealed that the pre-existing official population counts were overestimated by 1.5 million individuals (out of a total population of 80.3 million). As the German statistical offices did not produce adjusted intercensal population estimates by age, we had to develop and apply our own methodology for data harmonization. Period life tables by sex, year and single year of age (0?110+) were calculated using the HMD methodology for the period 1982?2015. Because of differences in the definition of live births in East Germany prior to reunification, we make all comparisons from age 5 years onwards. Further details about the German Regional HMD and its sources are provided in the Online Supplementary Appendix.
+
+Additional data and methods
+
+
+More details on the data sources and methods used to calculate trends in regional e5 and national income across countries, as well as on the contour-decomposition methodology, can be found in the Online Supplementary Appendix.
+
+Results
+
+Inequalities in e5 between German states changed substantially over the 1982?2015 period. Among women, the e5 of eastern German states went from having e5 values below the lowest e5 in western German states prior to reunification, to having values that lie firmly within the middle of the state-level e5 distribution by around 2000. Among men, eastern German states had generally lower e5 levels throughout the period, with differences peaking shortly after reunification. Men and women started the period each with an SD in state-level e5 of about 1 year across Germany. From 1985 to reunification in 1990, e5 inequalities between states increased steeply. This was a period when e5 inequalities between western German states declined, whereas e5 differences between western and eastern German states increased. Immediately following reunification in 1990, eastern Germans experienced reductions in e5 (i.e. increases in mortality), especially pronounced among men. This caused state-level inequalities across the whole of Germany to reach their peak, before gradually falling back to their initial levels by around the mid-1990s for women and late 1990s for men. Women continued to experience declines in the SD of e5 in Germany, to a level of around 6 months in 2015, which is below that in western Germany and about half of its starting level in 1982. The SD in e5 for German men has been stable since the mid-2000s, at just under 1 year, and about 20% higher than the SD in western Germany.
+
+In the early years following reunification, Germany had the highest regional mortality disparities for women and second-highest for men across all selected countries. However, within 10 years, these inequalities had decreased to average levels for men and to among the lowest observed levels for women, alongside those in Poland and Japan. Moreover, SD levels in Germany have either declined or been stable over the entire observation period. By contrast, the USA, Canada and Italy have all experienced sustained increases in SD since at least the turn of the century.
+
+Germany consistently had among the highest SD in state-level per-capita GDP over the period from 1991 to 2015, despite its low SD in state-level e5, compared with other large European countries. In the 1990s, regional GDP differences were actually increasing, whereas mortality disparities were decreasing. Thus, the regional SD convergence in e5 in Germany occurred despite persisting regional economic disparities. We tested this relationship more rigorously in a series of panel regressions. We found that the change in per-capita GDP was associated with the change in life expectancy at the subnational level; however there was no association found between the SD (GDP) and the SD (e5) across regions within countries. To visualize the shifting regional variation patterns, Preston curves, i.e. the log-linear relationship between per-capita GDP and e5, across the German states for three time periods show that increasing state-level GDP is associated with higher life expectancy for men, but the slope of the association is nearly flat for women.
+
+Overall, the main message from these contour decompositions is that women are converging in their age patterns of mortality regardless of East?West location, whereas different age patterns of mortality have emerged among men in the different groups of states, despite some convergence in life expectancy.
+
+Discussion
+
+
+Interpretation
+Our analysis reveals a key dissociation: while a state¡¯s wealth is linked to its population¡¯s longevity, the degree of inequality in wealth across German states is not mirrored in the degree of inequality in their life expectancy. This underscores that high regional economic disparities do not inevitably translate into high regional mortality disparities.
+The reasons for Germany¡¯s low regional mortality inequalities despite high economic inequalities remain speculative. Potential explanatory pathways warranting future investigation may include its strong interstate fiscal equalization system, polycentric economic structure, and the absence of stark regional divides in key health behaviours.
+
+
+Regional inequalities in per-capita GDP and regional inequalities in life expectancy
+Although we found that regional per-capita GDP levels were associated with regional life-expectancy levels within large European nations, which is consistent with existing findings on the relationship between mortality and economic conditions at the national and subnational regional levels, we did not find any association between inequalities in GDP and inequalities in life expectancy across subnational regions within these same countries.
+
+In explaining these findings, first it is important to recall that the Preston-curve relationship was log-linear, meaning that increasing gains in GDP across populations corresponded to smaller gains in life expectancy. Given that the analysed countries have comparatively high levels of per-capita GDP, this might contribute to weaken the relationship between inequalities in GDP and inequalities in life expectancy. Our association plots also suggest that the distribution of income across subnational regions is unlikely to be one of the primary determinants of regional inequalities in life expectancy, at least in major European countries. This concords with findings at the individual level showing that the relationship between income inequality and inequalities in life expectancy is weaker in countries guided by a more extensive state-welfare system compared with the USA or the UK.
+
+Whereas regional contextual conditions do not appear to have a strong influence on mortality for the German state populations as a whole, it could be that this relationship differs by level of socio-economic status, which we were not able to test for. Findings from outside of Germany have shown the regional context to be particularly salient for individuals of low socio-economic status. Differences in mortality by education or income were larger for the most disadvantaged compared with least disadvantaged socio-economic groups across states, counties and commuting zones in the USA, and across European countries, suggesting that personal resources act as a buffer to living in countries or regions with less favourable health and social conditions, and weaker economic opportunities. Within US commuting zones, regional inequalities in mortality were strongly associated with factors that correlate to regional opportunities such as the fraction of immigrants, median house values and local government expenditures per capita, whereas factors associated with short-term economic conditions such as the unemployment rate or changes in the size of the labour force did not seem to be as important.
+
+However, if such contextual effects were important determinants of mortality at the German state level, we would have expected moderately high state-level inequalities in life expectancy, given the comparatively large regional differences in living conditions. This could result from compositional effects if poorer states contained a higher concentration of disadvantaged individuals, in part due to selective migration, as well as direct effects if per-capita income were causally associated with life expectancy or if disadvantaged individuals fared worse in poorer states.
+
+The low regional inequality in life expectancy in Germany
+Whereas this study was not designed to identify the mechanisms that generated comparatively low state-level inequalities in German mortality, we can speculate about a number of potential pathways that warrant future exploration. These include the impacts of fiscal transfers to ensure equality in social spending between the states, a diffused economy with many regional hubs and the patterning of health-adverse behaviour, particularly smoking.
+
+Germany is a federation with much of the responsibility for health and welfare falling within the jurisdiction of the individual states. Nevertheless, Article 72, paragraph 2 of the German Constitution explicitly gives the national government the right to intervene and legislate on matters relating to the ¡®establishment of equivalent living conditions throughout the federal territory¡¯. In practice, this has meant substantial economic transfers from western Germany to the states of the former East Germany in the form of a 5.5% ¡®solidarity¡¯ surcharge levied on income tax, which continues to this day, almost 30 years after reunification. Also, a number of less wealthy western German states benefit from transfers from southern Germany, which might also have fostered convergence within western Germany.
+
+Among European countries, economic activity is often strongly concentrated in capital regions. This is certainly the case for the UK and France, but not for Germany, which is characterized by a polycentric spatial economic structure with important economic centres dispersed across the country. Thus, whereas our results suggest that state-level variation in GDP was not an important factor driving state-level mortality inequalities in Europe, it could be that the skew in the GDP distribution across states plays a role.
+
+The patterning of health behaviours, particularly smoking, has been shown to be a major driver of regional differences in mortality in the USA. Smoking is likely to be playing a lesser role in Germany. For one, smoking-attributable mortality is lower in Germany than in Anglo-Saxon countries. Second, women from the more deprived eastern states historically smoked less than those in the west, but differences were less pronounced between eastern and western men.
+
+It is important to point out that low state-level inequality in mortality is not the same as low inequality at the individual level. We showed that inequalities in GDP per capita between states in Germany have remained relatively stable since the 2000s, suggesting that most of the observed increasing income inequality in the country at the national level results from increasing within-state income inequality. If income inequality were an important determinant of population health in Germany, this would not be captured by analysis at the state level.
+
+Conclusion
+
+In summary, our results showing low variation in life expectancy across German states support the argument that future health and social policies to further tackle mortality inequalities in Germany should be refocused away from small regional disparities in mortality towards the seemingly larger socioeconomic status (SES) disparities across individuals. To that end, results from the new German national cohort study may improve estimates of the socio-economic gradient in mortality. However, until the German census and population registers are linked to the death registries, the surveillance of mortality inequalities, particularly with regard to age and cause of death, will be unsatisfactory. It is nevertheless noteworthy that Germany reports low regional mortality disparities even though inequalities across SES groups appear to be comparable to other high-income countries.
+
+By gaining insight into the reasons for low and converging variation in life expectancy across states, the German example can demonstrate to other nations how massive sociopolitical change and long-term spatial socio-economic differences do not necessarily need to coincide with large spatial disparities in survival.
+
